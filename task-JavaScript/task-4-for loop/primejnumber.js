@@ -1,0 +1,10 @@
+var num = 17;
+var isPrime = true;
+
+for (let i = 2; i < num; i++) {
+    if (num % i === 0) {
+        isPrime = false;
+        break;
+    }
+}
+console.log(isPrime?"primeNo":"not Prime");
